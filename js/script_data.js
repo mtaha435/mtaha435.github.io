@@ -44,7 +44,7 @@ function renderProjects() {
     ).join('');
 
     const card = document.createElement('a');
-    card.href = p.github || '#'; // Fallback to # if link is missing
+    card.href = p.link || p.github || '#'; // Fallback to # if link is missing
     card.target = "_blank";
     card.className = `project-card ${isMatched ? 'highlighted-project' : ''}`;
     card.style.textDecoration = 'none'; 

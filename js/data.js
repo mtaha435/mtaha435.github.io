@@ -39,6 +39,13 @@ const projects = [
     github: 'https://github.com/mtaha435/ML-Project'
   },
   {
+    title:'Credit Default Prediction & Fairness Audit',
+    stack:['Python','Pandas','NumPy','Scikit-Learn','LightGBM','SHAP'],
+    date:'2026',
+    desc:'Data mining study on 307K Home Credit applicants. Relational financial history lifted LightGBM PR-AUC from 0.242 to 0.277, with SHAP tipping-point analysis, behavioural clustering, and a gender/age fairness audit with post-processing mitigation.',
+    link: 'credit_default.pdf'
+  },
+  {
     title:'GSU Registration Script',
     stack:['Python','Selenium'],
     date:'2023',
